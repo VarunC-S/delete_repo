@@ -1,0 +1,5 @@
+{
+  "name": "StreamVibe OTT",
+  "description": "A professional mini OTT platform with a structured backend, JWT authentication, and role-based content access.",
+  "requestFramePermissions": []
+}
